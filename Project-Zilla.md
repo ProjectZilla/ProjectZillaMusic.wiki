@@ -1,0 +1,3 @@
+Welcome to the ProjectZillaMusic wiki!
+Project Zilla is a world famous hiphop/rap music group that consists of Shawn Don, GhxstBxby, and Louie Chevrolet. 2023 Group of the Year By Brink TV on Comcast TV In Memphis, Atlanta, and Mobile. Known for Hit songs Push It, Pop Trunk, Take Off, All Gold and many more. These Guys are from (Oakdale (WEST) Kentucky).
+With music on all platforms be on the lookout for new Albums, EPs, and Singles. Also be on the lookout for dates of a Tour to start soon.
